@@ -17,6 +17,7 @@ Analytics Engineer · Digital Analyst
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![AppsFlyer](https://img.shields.io/badge/AppsFlyer-1A73E8?style=flat)
 ![Amplitude](https://img.shields.io/badge/Amplitude-1E61F0?style=flat)
+![PostHog](https://img.shields.io/badge/PostHog-000000?style=flat&logo=posthog&logoColor=white)
 
 ### AI-assisted engineering
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
