@@ -1,7 +1,5 @@
 ## Hi, I'm Piotr 👋
 
-Analytics Engineer · Digital Analyst
-
 ### Data engineering
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat)
