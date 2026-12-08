@@ -6,7 +6,6 @@
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat)
 ![Dataform](https://img.shields.io/badge/Dataform-4285F4?style=flat)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ### Tracking & measurement
